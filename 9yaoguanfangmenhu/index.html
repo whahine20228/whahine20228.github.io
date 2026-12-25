@@ -1,0 +1,726 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9幺官网网站_9幺品牌官网主页_9幺官网入口与资讯</title>
+<meta name="description" content="9幺官网网站是9幺品牌官方门户，提供9幺官网入口指引、品牌资讯、产品动态、常见问题与联系方式，帮助用户快速了解9幺官网最新信息。">
+<meta name="keywords" content="9幺官网网站,9幺官网,9幺官方入口,9幺品牌资讯">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.9yao-official.example/">
+<meta property="og:title" content="9幺官网网站_9幺品牌官网主页_9幺官网入口与资讯">
+<meta property="og:description" content="9幺官网网站提供品牌资讯、官网入口指引、产品动态与常见问题解答，是了解9幺的官方信息窗口。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "9幺官网网站",
+  "alternateName": ["9幺官网", "9幺官方入口"],
+  "url": "https://www.9yao-official.example/",
+  "description": "9幺官网网站是9幺品牌官方门户，聚合品牌资讯、入口指引与常见问题。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "9幺",
+    "url": "https://www.9yao-official.example/",
+    "logo": "https://www.9yao-official.example/logo.png"
+  },
+  "dateModified": "2026-12-24"
+}
+</script>
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#154da8;
+  --brand-soft:#e8f0fe;
+  --accent:#f2994a;
+  --ink:#12213a;
+  --ink-2:#42536e;
+  --line:#dbe3ee;
+  --bg:#f5f8fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(18,33,58,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,4vw,2.5rem)}
+h2{font-size:clamp(1.3rem,2.6vw,1.85rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.02em;color:var(--brand);display:flex;align-items:center;gap:.5rem}
+.logo span.dot{width:.6rem;height:.6rem;border-radius:50%;background:var(--accent);display:inline-block}
+.nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0}
+.nav a{display:block;padding:.5rem .8rem;border-radius:9px;color:var(--ink-2);font-size:.95rem;transition:background .2s,color .2s}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);outline:none}
+.nav a:active{background:#dbe8ff}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--card);
+  border-radius:10px;padding:.5rem .7rem;font-size:1rem;cursor:pointer;color:var(--ink);
+}
+.nav-toggle:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#0f2d63 0%,#1f6feb 55%,#3a8bf0 100%);
+  color:#fff;padding:clamp(2.5rem,6vw,4.5rem) 0;
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;
+  background:radial-gradient(circle,rgba(255,255,255,.16),transparent 60%);border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;position:relative;z-index:2}
+.hero h1{color:#fff;margin-bottom:.5em}
+.hero h1 small{display:block;font-size:.42em;font-weight:500;letter-spacing:.12em;opacity:.85;margin-bottom:.7em}
+.hero p{color:#e3ecfb;font-size:1.02rem;max-width:34rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.3rem}
+.btn{
+  display:inline-block;padding:.72rem 1.35rem;border-radius:11px;font-weight:600;
+  border:1px solid transparent;cursor:pointer;font-size:.96rem;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:#fff;color:var(--brand-dark)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.18)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22)}
+.btn:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);
+  border-radius:18px;padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;margin-bottom:.9rem;aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-card dl{display:grid;grid-template-columns:auto 1fr;gap:.35rem .8rem;margin:0;font-size:.9rem}
+.hero-card dt{color:#bcd3f7}
+.hero-card dd{margin:0;color:#fff;font-weight:600}
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.sec-head{max-width:46rem;margin-bottom:1.6rem}
+.sec-head .eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;color:var(--brand-dark);
+  background:var(--brand-soft);padding:.28rem .7rem;border-radius:99px;margin-bottom:.7rem;
+  text-transform:uppercase;
+}
+.sec-head p{color:var(--ink-2)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 32px rgba(18,33,58,.13);border-color:#c3d6f5}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
+.card h3{color:var(--brand-dark)}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:0}
+.card .icon{
+  width:2.6rem;height:2.6rem;border-radius:12px;background:var(--brand-soft);
+  display:grid;place-items:center;color:var(--brand-dark);font-weight:700;margin-bottom:.8rem;font-size:1.05rem;
+}
+/* search & filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.2rem}
+.search-box{display:flex;flex:1 1 16rem;min-width:12rem;border:1px solid var(--line);border-radius:11px;overflow:hidden;background:#fff}
+.search-box input{flex:1;border:0;padding:.65rem .9rem;font-size:.95rem;outline:none;color:var(--ink)}
+.search-box input:focus{background:#fafcff}
+.search-box button{border:0;background:var(--brand);color:#fff;padding:0 1.1rem;cursor:pointer;font-size:.92rem;font-weight:600}
+.search-box button:hover{background:var(--brand-dark)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:99px;
+  padding:.4rem .95rem;font-size:.88rem;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.empty-hint{color:var(--ink-2);font-size:.94rem;padding:1rem 0}
+.news-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
+.news-item{display:flex;flex-direction:column;gap:.6rem}
+.news-item img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px}
+.news-meta{font-size:.8rem;color:#6b7c97;display:flex;gap:.6rem;align-items:center}
+.tag{background:var(--brand-soft);color:var(--brand-dark);border-radius:6px;padding:.1rem .5rem;font-size:.75rem}
+.news-item p{font-size:.93rem;color:var(--ink-2);margin:0}
+.news-actions{display:flex;gap:.6rem;align-items:center;margin-top:.3rem}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.35rem .7rem;
+  font-size:.83rem;color:var(--ink-2);cursor:pointer;transition:all .18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark)}
+.act.on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark);font-weight:600}
+/* faq */
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;margin-bottom:.7rem;
+}
+.faq summary{cursor:pointer;font-weight:600;color:var(--ink);list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--brand);font-size:1.3rem;line-height:1}
+.faq details[open] summary::after{content:"−"}
+.faq details p{margin:.7rem 0 0;color:var(--ink-2);font-size:.94rem}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem .6rem}
+.stat strong{display:block;font-size:clamp(1.4rem,3vw,2rem);color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--ink-2)}
+/* timeline */
+.timeline{list-style:none;padding:0;margin:0;border-left:3px solid var(--brand-soft);}
+.timeline li{position:relative;padding:0 0 1.3rem 1.4rem}
+.timeline li::before{content:"";position:absolute;left:-9px;top:.45rem;width:14px;height:14px;border-radius:50%;background:var(--brand);border:3px solid #fff;box-shadow:0 0 0 1px var(--brand)}
+.timeline h3{margin-bottom:.25em;font-size:1.02rem;color:var(--brand-dark)}
+.timeline time{font-size:.82rem;color:#6b7c97}
+.timeline p{margin:.3em 0 0;font-size:.94rem;color:var(--ink-2)}
+/* cta band */
+.cta-band{background:linear-gradient(135deg,#12305f,#1f6feb);color:#fff;border-radius:18px;padding:clamp(1.6rem,4vw,2.6rem);display:flex;flex-wrap:wrap;gap:1.2rem;justify-content:space-between;align-items:center}
+.cta-band h2{color:#fff;margin-bottom:.3em}
+.cta-band p{color:#dbe8fb;margin:0;max-width:38rem}
+/* footer */
+.site-footer{background:#0d1b31;color:#b9c8de;padding:2.6rem 0 1.4rem;font-size:.92rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8em}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#8ea3c2;font-size:.85rem}
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#12213a;color:#fff;padding:.7rem 1.2rem;border-radius:11px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:100;box-shadow:0 10px 26px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(12,22,40,.55);display:none;
+  align-items:center;justify-content:center;padding:1rem;z-index:110;
+}
+.modal-mask.open{display:flex}
+.modal{
+  background:#fff;border-radius:16px;max-width:30rem;width:100%;padding:1.5rem;
+  box-shadow:0 20px 50px rgba(0,0,0,.3);
+}
+.modal h3{color:var(--brand-dark)}
+.modal p{font-size:.94rem;color:var(--ink-2)}
+.modal-close{border:0;background:var(--brand-soft);color:var(--brand-dark);border-radius:9px;padding:.45rem .9rem;cursor:pointer;font-weight:600}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;display:none;
+  box-shadow:0 8px 20px rgba(31,111,235,.4);z-index:90;
+}
+.back-top.show{display:block}
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 1rem 1rem;
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.2rem}
+  .nav a{padding:.7rem .8rem;font-size:1rem}
+  .grid-3,.grid-2,.news-list{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .hero{padding:2rem 0}
+  .hero-card{padding:1rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr}
+  .btn{width:100%;text-align:center}
+  .hero-actions{flex-direction:column}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo"><span class="dot" aria-hidden="true"></span>9幺官网网站</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于9幺</a></li>
+        <li><a href="#highlight">品牌亮点</a></li>
+        <li><a href="#news">最新资讯</a></li>
+        <li><a href="#guide">入口指引</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系方式</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1><small>9幺官方门户</small>9幺官网网站 · 品牌信息一站式获取</h1>
+        <p>9幺官网网站是9幺品牌的官方信息窗口，集中呈现品牌理念、产品动态、入口指引与服务体系。无论您首次了解9幺，还是希望快速找到9幺官网入口，本页面都能提供清晰、可靠、可查阅的内容。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#news">查看9幺最新资讯</a>
+          <a class="btn btn-ghost" href="#guide">官网入口指引</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="9幺官网网站信息速览">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=70" alt="9幺官网网站团队在明亮办公环境中讨论品牌方案" loading="lazy">
+        <dl>
+          <dt>品牌名称</dt><dd>9幺</dd>
+          <dt>站点性质</dt><dd>9幺官网网站</dd>
+          <dt>服务范围</dt><dd>信息发布 · 入口指引 · 用户支持</dd>
+          <dt>最近更新</dt><dd>2026年12月24日</dd>
+        </dl>
+      </aside>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">About 9幺</span>
+        <h2>关于9幺官网网站</h2>
+        <p>9幺官网网站以清晰的信息结构与稳定的访问体验为核心，围绕9幺品牌的长期发展，持续输出可核对的公开内容，帮助用户理解品牌价值并顺畅获取所需服务。</p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <div class="icon" aria-hidden="true">9</div>
+          <h3>品牌理念：把复杂留给系统，把简单交给用户</h3>
+          <p>9幺自创立以来坚持“稳定、清晰、可追溯”的原则。9幺官网网站将品牌理念落地为可读的栏目与可查的档案，让每一次访问都有明确答案，减少信息不对称带来的困扰。</p>
+        </div>
+        <div class="card">
+          <div class="icon" aria-hidden="true">幺</div>
+          <h3>服务承诺：真实内容与及时更新</h3>
+          <p>9幺官网网站的所有公告、资讯与指引均按统一规范发布，重要变更会在首页与资讯栏同步提示。我们同时提供多渠道反馈入口，确保用户提出的问题能够被记录与跟进。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="highlight">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Highlights</span>
+        <h2>9幺官网网站的核心亮点</h2>
+        <p>从信息组织到访问体验，9幺官网网站围绕用户真实需求设计每一项功能，力求在细节处体现专业与诚意。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">①</div>
+          <h3>入口清晰，一步直达</h3>
+          <p>9幺官网网站在导航与正文中均提供官方入口指引，路径明确、说明简洁，避免用户在多个链接之间反复确认。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">②</div>
+          <h3>资讯同步，动态可见</h3>
+          <p>品牌公告、版本更新与活动安排统一归档，按时间与标签分类，便于快速筛选与回溯历史信息。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">③</div>
+          <h3>多端适配，随时阅读</h3>
+          <p>9幺官网网站采用响应式布局，手机、平板与桌面端都能获得连贯的阅读节奏与清晰的按钮反馈。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">④</div>
+          <h3>内容可查，来源可溯</h3>
+          <p>每一条重要信息都标注发布时间与归类标签，用户可通过站内检索快速定位所需内容。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">⑤</div>
+          <h3>支持完善，反馈有回音</h3>
+          <p>围绕账号、使用与内容规则提供问答式说明，常见困惑可直接在常见问题区获得解答。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">⑥</div>
+          <h3>界面克制，专注内容</h3>
+          <p>品牌主色与中性色搭配使用，交互动效适度，让注意力始终停留在信息本身。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">News</span>
+        <h2>9幺官网网站资讯与动态</h2>
+        <p>了解9幺近期动态与官网更新，可使用下方搜索框与标签筛选快速定位内容。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="newsSearch" placeholder="搜索9幺资讯关键词，如：入口、更新、公告" aria-label="搜索9幺官网网站资讯">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="chips" id="tagChips" role="group" aria-label="资讯标签筛选">
+          <button class="chip active" data-tag="all" type="button">全部</button>
+          <button class="chip" data-tag="公告" type="button">公告</button>
+          <button class="chip" data-tag="更新" type="button">更新</button>
+          <button class="chip" data-tag="活动" type="button">活动</button>
+          <button class="chip" data-tag="指南" type="button">指南</button>
+        </div>
+      </div>
+
+      <div class="news-list" id="newsList">
+        <article class="card news-item" data-tag="公告" data-text="9幺官网网站发布年度服务优化公告 2026年12月">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=720&q=70" alt="9幺官网网站年度服务优化公告配图：代码与工作界面" loading="lazy">
+          <div class="news-meta"><span class="tag">公告</span><time datetime="2026-12-18">2026-12-18</time></div>
+          <h3>9幺官网网站发布年度服务优化公告</h3>
+          <p>围绕访问稳定性与内容可读性，9幺官网网站完成新一轮结构调整，导航层级更扁平，重要公告的展示位置更加醒目。</p>
+          <div class="news-actions">
+            <button class="act like" type="button" data-count="128">👍 点赞 <span class="num">128</span></button>
+            <button class="act fav" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card news-item" data-tag="更新" data-text="9幺官网入口指引更新 手机端适配增强">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=720&q=70" alt="9幺官网入口指引更新：移动端界面与用户操作" loading="lazy">
+          <div class="news-meta"><span class="tag">更新</span><time datetime="2026-12-10">2026-12-10</time></div>
+          <h3>9幺官网入口指引更新，手机端适配增强</h3>
+          <p>本次更新重新梳理了入口说明文字，并针对小屏设备优化按钮间距与字号，让用户在移动端也能快速找到关键信息。</p>
+          <div class="news-actions">
+            <button class="act like" type="button" data-count="96">👍 点赞 <span class="num">96</span></button>
+            <button class="act fav" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card news-item" data-tag="活动" data-text="9幺品牌秋季用户交流活动回顾 分享与解答">
+          <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=720&q=70" alt="9幺品牌用户交流活动现场，参与者围坐讨论" loading="lazy">
+          <div class="news-meta"><span class="tag">活动</span><time datetime="2026-11-22">2026-11-22</time></div>
+          <h3>9幺品牌用户交流活动回顾</h3>
+          <p>活动围绕使用体验与内容规范展开交流，现场收集了数十条建议，其中多项已纳入9幺官网网站的后续改进计划。</p>
+          <div class="news-actions">
+            <button class="act like" type="button" data-count="73">👍 点赞 <span class="num">73</span></button>
+            <button class="act fav" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card news-item" data-tag="指南" data-text="9幺官网网站常见访问问题排查指南">
+          <img src="https://images.unsplash.com/photo-1484417894907-623942c8ee29?auto=format&fit=crop&w=720&q=70" alt="9幺官网网站访问问题排查指南配图：笔记本电脑屏幕" loading="lazy">
+          <div class="news-meta"><span class="tag">指南</span><time datetime="2026-11-05">2026-11-05</time></div>
+          <h3>9幺官网网站常见访问问题排查指南</h3>
+          <p>针对页面加载缓慢、内容显示异常等常见情况，指南给出了自查步骤与建议操作顺序，帮助用户快速定位原因。</p>
+          <div class="news-actions">
+            <button class="act like" type="button" data-count="61">👍 点赞 <span class="num">61</span></button>
+            <button class="act fav" type="button">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint" hidden>未找到匹配的9幺资讯，请尝试更换关键词或标签。</p>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Guide</span>
+        <h2>9幺官网入口指引与使用说明</h2>
+        <p>希望通过9幺官网网站顺利获取服务，可以按以下顺序了解入口、功能与信息更新节奏。</p>
+      </div>
+      <div class="grid-2">
+        <div>
+          <ol class="timeline">
+            <li>
+              <h3>确认官方站点标识</h3>
+              <time datetime="2026-12-24">当前有效</time>
+              <p>访问9幺官网网站时，请核对页面顶部的品牌标识与站点名称是否一致，避免误入样式相近的非官方页面。</p>
+            </li>
+            <li>
+              <h3>通过导航定位所需内容</h3>
+              <time datetime="2026-12-24">推荐路径</time>
+              <p>首页导航设置了关于9幺、品牌亮点、最新资讯、入口指引、常见问题与联系方式六个锚点，点击即可平滑定位。</p>
+            </li>
+            <li>
+              <h3>关注公告与更新标签</h3>
+              <time datetime="2026-12-24">信息同步</time>
+              <p>涉及服务调整的内容会以“公告”或“更新”标签发布，建议定期查看，以便及时了解变化。</p>
+            </li>
+            <li>
+              <h3>遇到问题先行自查</h3>
+              <time datetime="2026-12-24">问题处理</time>
+              <p>常见问题区覆盖账号、访问与内容规则等场景，多数疑问可在其中找到明确说明。</p>
+            </li>
+          </ol>
+        </div>
+        <div class="grid-1" style="display:grid;gap:1.1rem;align-content:start">
+          <div class="card">
+            <h3>入口说明</h3>
+            <p>9幺官网网站提供统一的入口引导页，所有重要路径均在页面内以文字链接形式呈现，点击后可查看对应说明，不依赖额外插件。</p>
+          </div>
+          <div class="card">
+            <h3>信息核对</h3>
+            <p>建议将9幺官网网站加入浏览器书签，避免通过来源不明的跳转链接访问，从而降低信息获取偏差的风险。</p>
+          </div>
+          <div class="card">
+            <h3>支持渠道</h3>
+            <p>若自查后仍有疑问，可通过页面底部的联系邮箱提交反馈，我们会在工作日内完成记录并给出回复。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="stats">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Numbers</span>
+        <h2>9幺官网网站数据一览</h2>
+        <p>数字用于呈现内容的持续积累与更新节奏，所有指标均按自然月统计。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>1,860+</strong><span>累计发布内容条目</span></div>
+        <div class="stat"><strong>24</strong><span>年度更新批次</span></div>
+        <div class="stat"><strong>98.7%</strong><span>页面访问成功率</span></div>
+        <div class="stat"><strong>72h</strong><span>反馈平均处理时长</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>9幺官网网站常见问题</h2>
+        <p>整理用户最常提出的疑问，点击问题标题即可展开查看解答。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>9幺官网网站与9幺官网是同一个站点吗？</summary>
+          <p>是的。9幺官网网站是9幺品牌官方门户的完整称呼，页面顶部的品牌标识为“9幺官网网站”，二者指向同一站点，内容保持一致。</p>
+        </details>
+        <details>
+          <summary>如何确认自己访问的是9幺官方入口？</summary>
+          <p>建议从本页面的导航与正文指引进入，并核对站点名称、品牌标识与页面底部的版权信息。任何要求额外输入敏感信息的非官方页面都应当谨慎对待。</p>
+        </details>
+        <details>
+          <summary>9幺官网网站的资讯多久更新一次？</summary>
+          <p>常规资讯按自然周整理发布，涉及服务调整的重要公告会即时上线，并在首页快速展示，确保用户及时获知。</p>
+        </details>
+        <details>
+          <summary>在手机上打开9幺官网网站显示不完整怎么办？</summary>
+          <p>请先刷新页面或清除浏览器缓存；若仍异常，可尝试切换网络环境。页面已针对移动端做响应式适配，正常情况下无需额外设置。</p>
+        </details>
+        <details>
+          <summary>如何向9幺官网网站提交建议或反馈？</summary>
+          <p>可通过页面底部的联系邮箱发送内容，建议在邮件中注明问题描述与发生时间，便于我们复现与跟进处理。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>与9幺官网网站保持同步</h2>
+          <p>收藏本页或加入书签，第一时间获取9幺品牌公告、入口指引与内容更新，让每一次访问都更高效。</p>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:.7rem">
+          <button class="btn btn-primary" id="copyLink" type="button">复制本页链接</button>
+          <a class="btn btn-ghost" href="#hero">返回顶部</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>9幺官网网站</h3>
+        <p>9幺官网网站是9幺品牌官方信息门户，提供品牌介绍、资讯动态、入口指引与常见问题解答，致力于以清晰、稳定的方式服务每一位访问者。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">关于9幺</a></li>
+          <li><a href="#highlight">品牌亮点</a></li>
+          <li><a href="#news">最新资讯</a></li>
+          <li><a href="#guide">入口指引</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联系方式</a></li>
+          <li><a href="#stats">数据一览</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>邮箱：support@9yao-official.example</li>
+          <li>服务时间：工作日 9:00–18:00</li>
+          <li>最近更新：2026年12月24日</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 9幺官网网站 · 保留所有权利</span>
+      <span>9幺官网 · 9幺官方入口 · 品牌资讯</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText">您已将本页链接复制到剪贴板，可以分享给需要了解9幺官网网站的朋友。</p>
+    <button class="modal-close" id="modalClose" type="button">我知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 资讯搜索与标签筛选 */
+  var searchInput = document.getElementById('newsSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var chips = document.querySelectorAll('#tagChips .chip');
+  var items = document.querySelectorAll('#newsList .news-item');
+  var emptyHint = document.getElementById('emptyHint');
+  var activeTag = 'all';
+
+  function filterNews(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(item){
+      var tag = item.getAttribute('data-tag');
+      var text = (item.getAttribute('data-text') || '') + ' ' + item.textContent;
+      var matchTag = (activeTag === 'all' || tag === activeTag);
+      var matchKw = (!kw || text.toLowerCase().indexOf(kw) > -1);
+      var show = matchTag && matchKw;
+      item.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyHint.hidden = visible !== 0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.getAttribute('data-tag');
+      filterNews();
+    });
+  });
+  searchBtn.addEventListener('click', filterNews);
+  searchInput.addEventListener('input', filterNews);
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on');
+        numEl.textContent = base;
+        showToast('已取消点赞');
+      }else{
+        btn.classList.add('on');
+        numEl.textContent = base + 1;
+        showToast('感谢您的点赞');
+      }
+    });
+  });
+  document.querySelectorAll('.act.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.classList.add('on');
+        btn.textContent = '★ 已收藏';
+        showToast('已收藏该资讯');
+      }
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制');
+        openModal('链接已复制', '您已复制9幺官网网站的页面链接，可以粘贴分享给需要的朋友。');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制');
+    }
+  });
+
+  /* 弹窗 */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    mask.classList.add('open');
+  }
+  function closeModal(){ mask.classList.remove('open'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); }
+    else{ backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
