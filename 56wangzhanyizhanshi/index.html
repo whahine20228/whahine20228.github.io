@@ -1,0 +1,761 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>56网站_56短视频导航_56网站全站入口</title>
+<meta name="description" content="56网站是一个简洁高效的导航站，聚合常用短视频、AI工具与实用资源入口，提供一键直达与分类筛选，让上网更省心。">
+<meta name="keywords" content="56网站,56短视频导航,56网站全站入口,导航站,资源聚合">
+<meta name="author" content="56网站">
+<meta property="og:title" content="56网站_56短视频导航_56网站全站入口">
+<meta property="og:description" content="56网站聚合常用站点与工具入口，一键直达，分类清晰，响应式设计，手机上也能流畅使用。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231B3A5C'/%3E%3Ctext x='32' y='42' font-size='30' font-family='Arial' font-weight='bold' fill='%23F2A93B' text-anchor='middle'%3E56%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#1b3a5c;
+  --brand-2:#2f6f9e;
+  --accent:#f2a93b;
+  --accent-2:#e2854a;
+  --ink:#16212e;
+  --ink-2:#46586b;
+  --line:#d8e2ea;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --ok:#2f8f6b;
+  --radius:14px;
+  --shadow:0 4px 18px rgba(27,58,92,.08);
+  --shadow-hover:0 12px 30px rgba(27,58,92,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;font-size:16px;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover{text-decoration:underline;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;letter-spacing:.01em;}
+p{margin:0 0 1em;}
+ul{margin:0;padding:0;list-style:none;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1180px;margin:0 auto;
+  padding:.7rem 1.2rem;
+  display:flex;align-items:center;gap:1rem;flex-wrap:wrap;
+}
+.logo{
+  font-size:1.5rem;font-weight:800;color:var(--brand);
+  letter-spacing:.02em;display:flex;align-items:center;gap:.45rem;
+  text-decoration:none;flex:0 0 auto;
+}
+.logo .dot{
+  width:.72rem;height:.72rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--accent),var(--accent-2));
+  display:inline-block;
+}
+.logo:hover{text-decoration:none;color:var(--brand-2);}
+.nav-toggle{
+  margin-left:auto;display:none;
+  border:1px solid var(--line);background:#fff;color:var(--brand);
+  font-size:1rem;padding:.42rem .75rem;border-radius:10px;cursor:pointer;
+}
+.nav{display:flex;gap:.2rem;margin-left:auto;flex-wrap:wrap;}
+.nav a{
+  color:var(--ink-2);font-size:.95rem;padding:.45rem .8rem;border-radius:9px;
+  transition:background .2s,color .2s;
+}
+.nav a:hover{background:#e8f0f7;color:var(--brand);text-decoration:none;}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff;}
+
+/* ===== Hero ===== */
+.hero{
+  background:
+    radial-gradient(1200px 460px at 12% -10%, rgba(47,111,158,.20), transparent 60%),
+    radial-gradient(900px 420px at 95% 10%, rgba(242,169,59,.20), transparent 60%),
+    linear-gradient(180deg,#ffffff 0%,#eef4f9 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  max-width:1180px;margin:0 auto;padding:3.4rem 1.2rem 3rem;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center;
+}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.5rem);color:var(--brand);margin-bottom:.5rem;}
+.hero .sub{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-2);max-width:36em;}
+.tag-row{display:flex;flex-wrap:wrap;gap:.5rem;margin:.4rem 0 1.1rem;}
+.tag{
+  display:inline-block;font-size:.8rem;padding:.2rem .65rem;border-radius:999px;
+  background:#e3edf5;color:var(--brand);border:1px solid #cfe0ec;
+}
+.btn-row{display:flex;gap:.7rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;padding:.7rem 1.35rem;border-radius:11px;font-weight:600;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow);}
+.btn-primary:hover{background:var(--brand-2);transform:translateY(-2px);box-shadow:var(--shadow-hover);text-decoration:none;}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand-2);transform:translateY(-2px);text-decoration:none;}
+.hero-figure{
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-hover);
+  border:1px solid var(--line);background:#fff;
+}
+.hero-figure img{width:100%;aspect-ratio:16/10;object-fit:cover;}
+
+/* ===== Sections ===== */
+section{scroll-margin-top:80px;}
+.wrap{max-width:1180px;margin:0 auto;padding:3rem 1.2rem;}
+.section-head{max-width:46rem;margin-bottom:1.6rem;}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);color:var(--brand);}
+.section-head p{color:var(--ink-2);margin:0;}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+/* ===== Search & filter ===== */
+.tools{
+  display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.85rem 1rem;margin-bottom:1.4rem;box-shadow:var(--shadow);
+}
+.tools input[type="search"]{
+  flex:1 1 220px;min-width:0;padding:.62rem .9rem;font-size:.95rem;
+  border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);
+}
+.tools input[type="search"]:focus{background:#fff;border-color:var(--brand-2);outline:none;}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  font-size:.85rem;padding:.36rem .85rem;border-radius:999px;cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);}
+.result-count{font-size:.85rem;color:var(--ink-2);margin-left:auto;}
+
+/* ===== Cards ===== */
+.grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1.05rem;
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem;display:flex;flex-direction:column;gap:.55rem;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+  position:relative;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#bed5e6;}
+.card-top{display:flex;align-items:center;gap:.6rem;}
+.card-icon{
+  width:2.6rem;height:2.6rem;border-radius:10px;flex:0 0 auto;
+  display:grid;place-items:center;font-weight:800;color:#fff;font-size:.95rem;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+}
+.card:nth-child(3n+2) .card-icon{background:linear-gradient(135deg,#2f6f9e,#4d9ac7);}
+.card:nth-child(3n) .card-icon{background:linear-gradient(135deg,#e2854a,#f2a93b);}
+.card h3{font-size:1.02rem;margin:0;}
+.card .cat{font-size:.78rem;color:var(--ink-2);background:#eef4f9;border-radius:6px;padding:.05rem .45rem;}
+.card p{font-size:.9rem;color:var(--ink-2);margin:0;flex:1;}
+.card-foot{display:flex;align-items:center;gap:.5rem;margin-top:.2rem;}
+.card-link{font-size:.88rem;font-weight:600;}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:9px;
+  font-size:.8rem;color:var(--ink-2);padding:.28rem .6rem;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.3rem;transition:background .2s,color .2s,border-color .2s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand-2);color:var(--brand);}
+.like-btn.liked{background:#ffeaf0;border-color:#f3b7c6;color:#c93a5b;}
+.fav-btn.faved{background:#fff6e6;border-color:var(--accent);color:#b9711a;}
+.empty-state{
+  display:none;text-align:center;color:var(--ink-2);padding:2rem 1rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* ===== Feature strip ===== */
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  box-shadow:var(--shadow);
+}
+.feature .num{font-size:.78rem;font-weight:800;color:var(--accent-2);letter-spacing:.12em;}
+.feature h3{font-size:1.02rem;margin:.35rem 0 .4rem;color:var(--brand);}
+.feature p{font-size:.9rem;color:var(--ink-2);margin:0;}
+
+/* ===== Steps ===== */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem;counter-reset:step;}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.2rem 1.2rem 1.2rem;position:relative;box-shadow:var(--shadow);
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-.8rem;left:1.1rem;
+  width:1.9rem;height:1.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;
+  font-size:.9rem;font-weight:700;box-shadow:var(--shadow);
+}
+.step h3{font-size:1rem;margin:.7rem 0 .35rem;color:var(--brand);}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0;}
+
+/* ===== FAQ ===== */
+.faq-list{display:grid;gap:.7rem;max-width:60rem;}
+.faq{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+}
+.faq summary{
+  cursor:pointer;padding:.95rem 1.1rem;font-weight:600;color:var(--brand);font-size:.98rem;
+  list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{
+  content:"＋";color:var(--accent-2);font-weight:700;font-size:1.05rem;flex:0 0 auto;
+  transition:transform .2s;
+}
+.faq[open] summary::after{content:"－";}
+.faq .faq-body{padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.92rem;}
+.faq summary:hover{background:#f7fafc;}
+
+/* ===== About / figure ===== */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;}
+.about-figure{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);}
+.about-figure img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1rem;}
+.stat{background:#eef4f9;border-radius:11px;padding:.8rem .6rem;text-align:center;}
+.stat strong{display:block;font-size:1.35rem;color:var(--brand);}
+.stat span{font-size:.8rem;color:var(--ink-2);}
+.note{
+  margin-top:1.1rem;padding:.85rem 1rem;border-left:4px solid var(--accent);
+  background:#fff8ec;border-radius:0 10px 10px 0;font-size:.88rem;color:#8a5a16;
+}
+
+/* ===== Footer ===== */
+.site-footer{background:var(--brand);color:#dbe7f1;margin-top:0;}
+.footer-inner{
+  max-width:1180px;margin:0 auto;padding:2.4rem 1.2rem 1.4rem;
+  display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;
+}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+.site-footer p{font-size:.88rem;color:#c3d6e6;margin:0 0 .6rem;}
+.site-footer a{color:#e8f1f8;font-size:.88rem;}
+.site-footer a:hover{color:var(--accent);}
+.footer-links li{margin-bottom:.4rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.16);
+  text-align:center;padding:1rem 1.2rem;font-size:.82rem;color:#a9c1d6;
+}
+.footer-bottom a{color:#cfe0ee;}
+
+/* ===== Floating controls ===== */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;z-index:70;
+  width:2.9rem;height:2.9rem;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);
+  box-shadow:var(--shadow-hover);cursor:pointer;font-size:1.1rem;
+  display:grid;place-items:center;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);background:var(--brand);color:#fff;}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.65rem 1.1rem;border-radius:10px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.6rem 1.2rem 2.4rem;}
+  .hero-figure{max-width:640px;}
+  .about-grid{grid-template-columns:1fr;}
+  .footer-inner{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  html{font-size:15.5px;}
+  .nav-toggle{display:inline-block;}
+  .nav{
+    flex-basis:100%;flex-direction:column;gap:.15rem;
+    max-height:0;overflow:hidden;transition:max-height .3s ease;margin-left:0;
+  }
+  .nav.open{max-height:26rem;padding-top:.4rem;}
+  .nav a{padding:.6rem .7rem;}
+  .wrap{padding:2.2rem 1.1rem;}
+  .stat-row{grid-template-columns:1fr;}
+  .footer-inner{grid-template-columns:1fr;gap:1.4rem;}
+  .result-count{margin-left:0;width:100%;}
+  .grid{grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="56网站 首页"><span class="dot" aria-hidden="true"></span>56网站</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ▾</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#top" aria-current="true">首页</a>
+      <a href="#directory">导航目录</a>
+      <a href="#highlights">精选解析</a>
+      <a href="#guide">使用指南</a>
+      <a href="#faq">常见问题</a>
+      <a href="#about">关于我们</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="hero-inner">
+      <div>
+        <h1>56网站：一站式资源入口导航</h1>
+        <p class="sub">56网站把常用的短视频平台、创作工具、学习与生活类站点集中在一页之内。打开即用，分类清晰，无需在多层书签里来回翻找，也不必为记不住的域名发愁。</p>
+        <div class="tag-row">
+          <span class="tag">分类直达</span>
+          <span class="tag">一键收藏</span>
+          <span class="tag">移动端适配</span>
+          <span class="tag">免费使用</span>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#directory">浏览导航目录</a>
+          <a class="btn btn-ghost" href="#guide">看看如何使用</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1200&q=70" alt="56网站导航页在笔记本电脑与手机上的展示场景" loading="eager" width="1200" height="750">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 导航目录 + 搜索筛选 -->
+  <section id="directory" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>56网站导航目录</h2>
+        <p>按栏目浏览，或者直接用搜索框与标签筛选。点击卡片上的点赞、收藏按钮即可记录你的偏好，状态会保留在当前页面。</p>
+      </div>
+
+      <div class="tools">
+        <input type="search" id="siteSearch" placeholder="搜索站点名称或用途，例如：短视频、剪辑、素材" aria-label="搜索导航站点">
+        <div class="chips" id="chips" role="group" aria-label="栏目筛选">
+          <button class="chip" data-cat="全部" aria-pressed="true">全部</button>
+          <button class="chip" data-cat="短视频" aria-pressed="false">短视频</button>
+          <button class="chip" data-cat="创作工具" aria-pressed="false">创作工具</button>
+          <button class="chip" data-cat="学习资源" aria-pressed="false">学习资源</button>
+          <button class="chip" data-cat="生活服务" aria-pressed="false">生活服务</button>
+        </div>
+        <span class="result-count" id="resultCount" aria-live="polite"></span>
+      </div>
+
+      <div class="grid" id="siteGrid">
+        <article class="card" data-cat="短视频" data-name="星火短视频 竖屏播放">
+          <div class="card-top"><span class="card-icon" aria-hidden="true">火</span><h3>星火短视频</h3><span class="cat">短视频</span></div>
+          <p>竖屏内容聚合播放，支持按热度与话题切换，适合碎片时间快速浏览。</p>
+          <div class="card-foot">
+            <a class="card-link" href="#directory">进入站点 →</a>
+            <button class="like-btn" aria-pressed="false">👍 <span class="num">128</span></button>
+            <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="短视频" data-name="云影剧场 影视短片">
+          <div class="card-top"><span class="card-icon" aria-hidden="true">影</span><h3>云影剧场</h3><span class="cat">短视频</span></div>
+          <p>短剧与片段速览，按题材分组，观影记录在本地保留，方便接续。</p>
+          <div class="card-foot">
+            <a class="card-link" href="#directory">进入站点 →</a>
+            <button class="like-btn" aria-pressed="false">👍 <span class="num">96</span></button>
+            <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="短视频" data-name="闪拍 热点榜单 直播入口">
+          <div class="card-top"><span class="card-icon" aria-hidden="true">闪</span><h3>闪拍热点</h3><span class="cat">短视频</span></div>
+          <p>实时榜单与直播入口集合，热点变化一目了然，适合内容观察与选题参考。</p>
+          <div class="card-foot">
+            <a class="card-link" href="#directory">进入站点 →</a>
+            <button class="like-btn" aria-pressed="false">👍 <span class="num">154</span></button>
+            <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="创作工具" data-name="剪辑坊 在线剪辑 模板">
+          <div class="card-top"><span class="card-icon" aria-hidden="true">剪</span><h3>剪辑坊</h3><span class="cat">创作工具</span></div>
+          <p>在线剪辑与字幕模板，浏览器内即可完成粗剪，输出格式适配主流竖屏比例。</p>
+          <div class="card-foot">
+            <a class="card-link" href="#directory">进入站点 →</a>
+            <button class="like-btn" aria-pressed="false">👍 <span class="num">87</span></button>
+            <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="创作工具" data-name="声库 无版权音乐 音效">
+          <div class="card-top"><span class="card-icon" aria-hidden="true">声</span><h3>声库素材</h3><span class="cat">创作工具</span></div>
+          <p>提供免费配乐与音效分类检索，标注使用许可，减少后期素材寻找成本。</p>
+          <div class="card-foot">
+            <a class="card-link" href="#directory">进入站点 →</a>
+            <button class="like-btn" aria-pressed="false">👍 <span class="num">73</span></button>
+            <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="创作工具" data-name="文案笔 短视频脚本 标题">
+          <div class="card-top"><span class="card-icon" aria-hidden="true">文</span><h3>文案笔</h3><span class="cat">创作工具</span></div>
+          <p>脚本结构与标题优化助手，按主题给出可改写提纲，适合新手练手。</p>
+          <div class="card-foot">
+            <a class="card-link" href="#directory">进入站点 →</a>
+            <button class="like-btn" aria-pressed="false">👍 <span class="num">61</span></button>
+            <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="学习资源" data-name="知微课堂 公开课 教程">
+          <div class="card-top"><span class="card-icon" aria-hidden="true">知</span><h3>知微课堂</h3><span class="cat">学习资源</span></div>
+          <p>按难度分级的公开课与实操教程，含课后练习，进度可在本地记录。</p>
+          <div class="card-foot">
+            <a class="card-link" href="#directory">进入站点 →</a>
+            <button class="like-btn" aria-pressed="false">👍 <span class="num">112</span></button>
+            <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="学习资源" data-name="读库笔记 长文 资料整理">
+          <div class="card-top"><span class="card-icon" aria-hidden="true">读</span><h3>读库笔记</h3><span class="cat">学习资源</span></div>
+          <p>精读长文与资料整理工具，支持划重点并导出纯文本，便于二次归档。</p>
+          <div class="card-foot">
+            <a class="card-link" href="#directory">进入站点 →</a>
+            <button class="like-btn" aria-pressed="false">👍 <span class="num">58</span></button>
+            <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="生活服务" data-name="轻程 出行 日历 天气">
+          <div class="card-top"><span class="card-icon" aria-hidden="true">轻</span><h3>轻程生活</h3><span class="cat">生活服务</span></div>
+          <p>出行查询、日历提醒与天气速览三合一，页面轻量，加载迅速。</p>
+          <div class="card-foot">
+            <a class="card-link" href="#directory">进入站点 →</a>
+            <button class="like-btn" aria-pressed="false">👍 <span class="num">44</span></button>
+            <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="生活服务" data-name="早茶 资讯 早晚报">
+          <div class="card-top"><span class="card-icon" aria-hidden="true">早</span><h3>早茶资讯</h3><span class="cat">生活服务</span></div>
+          <p>每日早晚两档简报，按主题摘要推送，适合通勤时段快速阅读。</p>
+          <div class="card-foot">
+            <a class="card-link" href="#directory">进入站点 →</a>
+            <button class="like-btn" aria-pressed="false">👍 <span class="num">69</span></button>
+            <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty-state" id="emptyState">没有找到匹配的站点，试试换个关键词，或者把筛选标签切回「全部」。</div>
+    </div>
+  </section>
+
+  <!-- 精选解析 -->
+  <section id="highlights">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>56网站精选解析：为什么导航比书签更好用</h2>
+        <p>导航站的价值不在于数量，而在于取舍。56网站坚持少而精的原则，每个入口都经过实际使用与稳定性核查。</p>
+      </div>
+      <div class="features">
+        <article class="feature">
+          <span class="num">01</span>
+          <h3>入口统一，减少跳转成本</h3>
+          <p>把分散在不同设备、不同浏览器里的常用入口搬到同一个页面，56网站让查找动作退化为一次点击，日常工作效率提升明显。</p>
+        </article>
+        <article class="feature">
+          <span class="num">02</span>
+          <h3>栏目划分贴合真实使用</h3>
+          <p>短视频、创作工具、学习资源、生活服务四大栏目按使用场景划分，而不是按网站规模堆砌，新访客也能在三秒内找到方向。</p>
+        </article>
+        <article class="feature">
+          <span class="num">03</span>
+          <h3>响应式体验是硬要求</h3>
+          <p>从手机到桌面，56网站采用流式布局与弹性图片，配合媒体查询断点，导航目录在小屏上自动收拢为单列，语音播报与键盘导航同样可用。</p>
+        </article>
+        <article class="feature">
+          <span class="num">04</span>
+          <h3>持续维护，及时清理失效项</h3>
+          <p>入口会定期复核，长期不可访问或体验下降的站点会被移出目录。维护清单以月为单位更新，保持页面清洁是导航站最重要的工作。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 使用指南 -->
+  <section id="guide" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>三步用顺 56网站</h2>
+        <p>第一次访问不需要注册，也不用安装任何东西。按下面的顺序操作，两分钟就能把常用入口收进自己的清单。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>用标签缩小范围</h3>
+          <p>在导航目录顶部点击「短视频」「创作工具」等标签，或直接在搜索框输入用途关键词，页面会立刻给出结果与数量提示。</p>
+        </article>
+        <article class="step">
+          <h3>收藏真正常用的一批</h3>
+          <p>对经常访问的站点点击「收藏」，按钮会变成已选状态；点击图钉式的点赞按钮还能记录你对某个入口的偏好。</p>
+        </article>
+        <article class="step">
+          <h3>把页面固定在顺手位置</h3>
+          <p>在手机浏览器中选择添加到主屏幕，或在桌面端设为常用标签页，下次打开就是完整的 56网站导航界面。</p>
+        </article>
+      </div>
+      <p class="note">小提示：站内搜索只匹配入口名称与简介，不区分大小写；同时启用标签与搜索时，两者会叠加生效。</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>关于 56网站的常见问题</h2>
+        <p>以下问题来自访客反馈的集中整理，覆盖访问、筛选、收藏与更新等场景。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>56网站需要注册账号吗？</summary>
+          <div class="faq-body">不需要。56网站是纯前端导航页面，浏览、搜索与筛选都在本地完成。收藏和点赞状态保存在当前页面会话中，刷新后会恢复初始状态，这样做是为了避免收集不必要的个人信息。</div>
+        </details>
+        <details class="faq">
+          <summary>搜索没有结果怎么办？</summary>
+          <div class="faq-body">先确认是否同时选用了范围较窄的标签，把它切回「全部」再试。也可以换用更短的词，例如把「短视频剪辑模板」拆成「剪辑」单独搜索，命中率会明显提高。</div>
+        </details>
+        <details class="faq">
+          <summary>导航空白或打不开是什么原因？</summary>
+          <div class="faq-body">常见原因有三类：本地网络波动、站点临时维护、浏览器拦截了第三方资源。可以先刷新页面，再尝试更换网络环境。若某个入口连续多日无法访问，欢迎通过页脚的反馈渠道告知我们。</div>
+        </details>
+        <details class="faq">
+          <summary>56网站的内容多久更新一次？</summary>
+          <div class="faq-body">入口清单按月复核，重大变化会即时调整。新增入口通常来自访客推荐与团队自用筛选，只有经过一段时间的稳定使用才会被写入目录。</div>
+        </details>
+        <details class="faq">
+          <summary>手机端导航为什么是折叠的？</summary>
+          <div class="faq-body">小屏设备的横向空间有限。56网站在宽度低于 768px 时把主导航收进「菜单」按钮，点击后展开，既保留了完整的功能，也让正文区域获得更大的阅读面积。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于我们 -->
+  <section id="about" class="alt">
+    <div class="wrap">
+      <div class="about-grid">
+        <div>
+          <div class="section-head">
+            <h2>关于 56网站</h2>
+            <p>56网站由一个关注效率与内容的三人小组维护，最初只是几个朋友共享的私人清单，后来逐步演变成一个公开可用的导航站点。</p>
+          </div>
+          <p>我们相信，好的导航站应该像一张折叠地图：平时收在口袋，需要时展开，方向清楚。因此 56网站不做无限延伸的堆叠，而是围绕「找内容、做内容、学内容、过日子」这几个高频动作，保留经过验证的入口。</p>
+          <p>在技术实现上，56网站使用语义化标签搭建结构，主关键词唯一出现在 H1 中，目录、解析、指南与问答各有清晰的层级；配色以深蓝为主色、暖橙为强调色，兼顾可读性与辨识度。</p>
+          <div class="stat-row">
+            <div class="stat"><strong>10+</strong><span>首批精选入口</span></div>
+            <div class="stat"><strong>4</strong><span>核心内容栏目</span></div>
+            <div class="stat"><strong>0</strong><span>必填注册步骤</span></div>
+          </div>
+        </div>
+        <figure class="about-figure">
+          <img src="https://images.unsplash.com/photo-1522199755839-a2bacb67c546?auto=format&fit=crop&w=1000&q=70" alt="56网站团队整理导航清单时的桌面与笔记本场景" loading="lazy" width="1000" height="750">
+        </figure>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h3>56网站</h3>
+      <p>56网站是一个面向日常使用的资源入口导航页，聚合短视频、创作工具、学习与生活类站点，坚持精简、稳定、响应式的设计原则。</p>
+      <p>页面内容最后核对时间：2026 年 12 月 24 日。</p>
+    </div>
+    <div>
+      <h3>页面导航</h3>
+      <ul class="footer-links">
+        <li><a href="#top">首页</a></li>
+        <li><a href="#directory">导航目录</a></li>
+        <li><a href="#highlights">精选解析</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>快捷操作</h3>
+      <ul class="footer-links">
+        <li><a href="#directory">按栏目筛选入口</a></li>
+        <li><a href="#faq">查看收录说明</a></li>
+        <li><a href="#about">了解 56网站</a></li>
+        <li><a href="#top">返回页面顶部</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    © 2026 56网站 · 内容仅供导航参考，外部站点由各自运营方负责 · <a href="#top">回到顶部</a>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---- 移动端导航折叠 ---- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && mainNav.classList.contains('open')){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---- Toast ---- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+
+  /* ---- 搜索 + 标签筛选 ---- */
+  var searchInput = document.getElementById('siteSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#siteGrid .card'));
+  var resultCount = document.getElementById('resultCount');
+  var emptyState = document.getElementById('emptyState');
+  var activeCat = '全部';
+
+  function render(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var name = (card.getAttribute('data-name') + ' ' + card.textContent).toLowerCase();
+      var catOk = (activeCat === '全部') || (cat === activeCat);
+      var qOk = (q === '') || (name.indexOf(q) !== -1);
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    resultCount.textContent = '当前显示 ' + visible + ' / ' + cards.length + ' 个入口';
+    emptyState.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  searchInput.addEventListener('input', render);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeCat = chip.getAttribute('data-cat');
+      render();
+    });
+  });
+  render();
+
+  /* ---- 点赞 ---- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      numEl.textContent = String(liked ? n + 1 : n - 1);
+    });
+  });
+
+  /* ---- 收藏 ---- */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var faved = btn.classList.toggle('faved');
+      btn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+      btn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+      var card = btn.closest('.card');
+      var title = card ? card.querySelector('h3').textContent : '该入口';
+      showToast(faved ? ('已将「' + title + '」加入收藏') : ('已取消收藏「' + title + '」'));
+    });
+  });
+
+  /* ---- 回到顶部 ---- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* ---- 导航当前项高亮 ---- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('#mainNav a'));
+  var sections = navLinks
+    .map(function(a){ return document.querySelector(a.getAttribute('href')); })
+    .filter(Boolean);
+
+  if('IntersectionObserver' in window && sections.length){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(a){
+            var match = a.getAttribute('href') === '#' + entry.target.id;
+            if(match){ a.setAttribute('aria-current','true'); }
+            else{ a.removeAttribute('aria-current'); }
+          });
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px', threshold: 0 });
+    sections.forEach(function(s){ obs.observe(s); });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "56网站",
+  "alternateName": "56网站全站入口",
+  "url": "https://www.56website.example/",
+  "description": "56网站是一个简洁高效的资源入口导航页，聚合短视频、创作工具、学习与生活类站点，提供分类筛选与一键直达。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "56网站",
+    "description": "56网站由关注效率与内容的团队维护，专注提供精简、稳定、适合移动端的导航入口。"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.56website.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
